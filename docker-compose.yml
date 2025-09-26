@@ -1,0 +1,10 @@
+version: '3.8'
+services:
+  flag-api:
+    build:
+      context: ./packages/api
+      dockerfile: Dockerfile
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=development

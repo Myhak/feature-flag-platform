@@ -1,0 +1,12 @@
+{
+  "name": "feature-flag-platform",
+  "version": "1.0.0",
+  "scripts": {
+    "api:dev": "cd packages/api && npm run dev",
+    "api:test": "cd packages/api && npm test",
+    "edge:dev": "cd packages/edge && npx wrangler dev",
+    "admin:dev": "cd packages/admin && npm run dev",
+    "install:all": "npm install && cd packages/api && npm install && cd ../edge && npm install && cd ../sdk && npm install && cd ../admin && npm install"
+  },
+  "private": true
+}

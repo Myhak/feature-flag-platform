@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Feature Flag Test Client</title>
+</head>
+<body>
+  <h1>Feature Flag Client</h1>
+  <pre id="output">Loading...</pre>
+
+  <script type="module">
+    async function getFlags() {
+      const userId = 'user-' + Math.random().toString(36).substr(2, 9);
+      const res = await fetch(`http://localhost:8787?user_id=${userId}&country=US&device=mobile`);
+      const flags = await res.json();
+      document.getElementById('output').textContent = JSON.stringify(flags, null, 2);
+      
+      // Пример использования
+      if (flags.new_checkout === 'v2') {
+        console.log('Using new checkout flow!');
+      }
+    }
+
+    getFlags();
+  </script>
+</body>
+</html>
