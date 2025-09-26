@@ -1,8 +1,6 @@
 # Feature Flag Platform (MVP)
 
-A serverless feature flag platform for A/B testing with edge delivery.
-
-## Local Setup
+## установка
 
 1. `cd packages/api && npm install && npm run build`
 2. `docker-compose up -d`
